@@ -1,0 +1,1282 @@
+{
+ "8-sutherland-st-melbourne": [
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/8-sutherland-st-melbourne/2-living-01-463d03a9.webp",
+   "srcSmall": "/media/properties/8-sutherland-st-melbourne/2-living-01-463d03a9-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/8-sutherland-st-melbourne/3-kitchen-01-3b05590d.webp",
+   "srcSmall": "/media/properties/8-sutherland-st-melbourne/3-kitchen-01-3b05590d-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/8-sutherland-st-melbourne/4-bedroom-01-98147b26.webp",
+   "srcSmall": "/media/properties/8-sutherland-st-melbourne/4-bedroom-01-98147b26-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/8-sutherland-st-melbourne/5-bathroom-01-deebde2c.webp",
+   "srcSmall": "/media/properties/8-sutherland-st-melbourne/5-bathroom-01-deebde2c-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/8-sutherland-st-melbourne/7-facility-01-dd33312b.webp",
+   "srcSmall": "/media/properties/8-sutherland-st-melbourne/7-facility-01-dd33312b-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FACILITY",
+   "position": 2,
+   "srcLarge": "/media/properties/8-sutherland-st-melbourne/7-facility-02-fdeb64be.webp",
+   "srcSmall": "/media/properties/8-sutherland-st-melbourne/7-facility-02-fdeb64be-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "33-mackenzie-st-melbourne": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/1-front-01-a90cd921.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/1-front-01-a90cd921-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FRONT",
+   "position": 2,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/1-front-02-fcb8eb71.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/1-front-02-fcb8eb71-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/2-living-01-9e2664a4.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/2-living-01-9e2664a4-sm.webp",
+   "width": 960,
+   "height": 720
+  },
+  {
+   "category": "LIVING",
+   "position": 2,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/2-living-02-6a560b45.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/2-living-02-6a560b45-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 3,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/2-living-03-82f906bc.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/2-living-03-82f906bc-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/3-kitchen-01-063a2281.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/3-kitchen-01-063a2281-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 2,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/3-kitchen-02-3c43bc77.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/3-kitchen-02-3c43bc77-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/4-bedroom-01-103cd085.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/4-bedroom-01-103cd085-sm.webp",
+   "width": 960,
+   "height": 720
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/5-bathroom-01-c7c6fdfd.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/5-bathroom-01-c7c6fdfd-sm.webp",
+   "width": 480,
+   "height": 360
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/33-mackenzie-st-melbourne/6-laundry-01-900e8872.webp",
+   "srcSmall": "/media/properties/33-mackenzie-st-melbourne/6-laundry-01-900e8872-sm.webp",
+   "width": 360,
+   "height": 480
+  }
+ ],
+ "668-bourke-st-melbourne": [
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/668-bourke-st-melbourne/2-living-01-79206280.webp",
+   "srcSmall": "/media/properties/668-bourke-st-melbourne/2-living-01-79206280-sm.webp",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/668-bourke-st-melbourne/3-kitchen-01-e73a4d08.webp",
+   "srcSmall": "/media/properties/668-bourke-st-melbourne/3-kitchen-01-e73a4d08-sm.webp",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/668-bourke-st-melbourne/4-bedroom-01-f9868916.webp",
+   "srcSmall": "/media/properties/668-bourke-st-melbourne/4-bedroom-01-f9868916-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/668-bourke-st-melbourne/6-laundry-01-b235a1eb.webp",
+   "srcSmall": "/media/properties/668-bourke-st-melbourne/6-laundry-01-b235a1eb-sm.webp",
+   "width": 600,
+   "height": 800
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/668-bourke-st-melbourne/7-facility-01-5160052b.webp",
+   "srcSmall": "/media/properties/668-bourke-st-melbourne/7-facility-01-5160052b-sm.webp",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "category": "FACILITY",
+   "position": 2,
+   "srcLarge": "/media/properties/668-bourke-st-melbourne/7-facility-02-5544cf10.webp",
+   "srcSmall": "/media/properties/668-bourke-st-melbourne/7-facility-02-5544cf10-sm.webp",
+   "width": 800,
+   "height": 600
+  }
+ ],
+ "228-abeckett-st-melbourne": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/228-abeckett-st-melbourne/1-front-01-ae77e865.webp",
+   "srcSmall": "/media/properties/228-abeckett-st-melbourne/1-front-01-ae77e865-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/228-abeckett-st-melbourne/2-living-01-d482be75.webp",
+   "srcSmall": "/media/properties/228-abeckett-st-melbourne/2-living-01-d482be75-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/228-abeckett-st-melbourne/3-kitchen-01-d867b608.webp",
+   "srcSmall": "/media/properties/228-abeckett-st-melbourne/3-kitchen-01-d867b608-sm.webp",
+   "width": 960,
+   "height": 720
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/228-abeckett-st-melbourne/4-bedroom-01-8272114b.webp",
+   "srcSmall": "/media/properties/228-abeckett-st-melbourne/4-bedroom-01-8272114b-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/228-abeckett-st-melbourne/5-bathroom-01-7386d11f.webp",
+   "srcSmall": "/media/properties/228-abeckett-st-melbourne/5-bathroom-01-7386d11f-sm.webp",
+   "width": 1024,
+   "height": 768
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/228-abeckett-st-melbourne/6-laundry-01-74379d48.webp",
+   "srcSmall": "/media/properties/228-abeckett-st-melbourne/6-laundry-01-74379d48-sm.webp",
+   "width": 720,
+   "height": 960
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/228-abeckett-st-melbourne/7-facility-01-cbb8149d.webp",
+   "srcSmall": "/media/properties/228-abeckett-st-melbourne/7-facility-01-cbb8149d-sm.webp",
+   "width": 960,
+   "height": 720
+  },
+  {
+   "category": "FACILITY",
+   "position": 2,
+   "srcLarge": "/media/properties/228-abeckett-st-melbourne/7-facility-02-060fb6c5.webp",
+   "srcSmall": "/media/properties/228-abeckett-st-melbourne/7-facility-02-060fb6c5-sm.webp",
+   "width": 960,
+   "height": 720
+  }
+ ],
+ "601-little-lonsdale-st-melbourne": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/601-little-lonsdale-st-melbourne/1-front-01-b60ecf8b.webp",
+   "srcSmall": "/media/properties/601-little-lonsdale-st-melbourne/1-front-01-b60ecf8b-sm.webp",
+   "width": 600,
+   "height": 800
+  },
+  {
+   "category": "FRONT",
+   "position": 2,
+   "srcLarge": "/media/properties/601-little-lonsdale-st-melbourne/1-front-02-e03e90ff.webp",
+   "srcSmall": "/media/properties/601-little-lonsdale-st-melbourne/1-front-02-e03e90ff-sm.webp",
+   "width": 600,
+   "height": 800
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/601-little-lonsdale-st-melbourne/3-kitchen-01-98f80469.webp",
+   "srcSmall": "/media/properties/601-little-lonsdale-st-melbourne/3-kitchen-01-98f80469-sm.webp",
+   "width": 600,
+   "height": 800
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/601-little-lonsdale-st-melbourne/4-bedroom-01-47971304.webp",
+   "srcSmall": "/media/properties/601-little-lonsdale-st-melbourne/4-bedroom-01-47971304-sm.webp",
+   "width": 480,
+   "height": 360
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/601-little-lonsdale-st-melbourne/7-facility-01-8cb9153e.webp",
+   "srcSmall": "/media/properties/601-little-lonsdale-st-melbourne/7-facility-01-8cb9153e-sm.webp",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "category": "FACILITY",
+   "position": 2,
+   "srcLarge": "/media/properties/601-little-lonsdale-st-melbourne/7-facility-02-34eedc59.webp",
+   "srcSmall": "/media/properties/601-little-lonsdale-st-melbourne/7-facility-02-34eedc59-sm.webp",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "category": "FACILITY",
+   "position": 3,
+   "srcLarge": "/media/properties/601-little-lonsdale-st-melbourne/7-facility-03-70fb9ac2.webp",
+   "srcSmall": "/media/properties/601-little-lonsdale-st-melbourne/7-facility-03-70fb9ac2-sm.webp",
+   "width": 1500,
+   "height": 2000
+  }
+ ],
+ "199-william-st-melbourne": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/199-william-st-melbourne/1-front-01-267de7dc.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/1-front-01-267de7dc-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FRONT",
+   "position": 2,
+   "srcLarge": "/media/properties/199-william-st-melbourne/1-front-02-7e8c2cd3.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/1-front-02-7e8c2cd3-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FRONT",
+   "position": 3,
+   "srcLarge": "/media/properties/199-william-st-melbourne/1-front-03-88d2b92c.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/1-front-03-88d2b92c-sm.webp",
+   "width": 360,
+   "height": 480
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/199-william-st-melbourne/2-living-01-44928bbc.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/2-living-01-44928bbc-sm.webp",
+   "width": 480,
+   "height": 360
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/199-william-st-melbourne/3-kitchen-01-499001f1.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/3-kitchen-01-499001f1-sm.webp",
+   "width": 480,
+   "height": 360
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/199-william-st-melbourne/4-bedroom-01-984c94fc.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/4-bedroom-01-984c94fc-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/199-william-st-melbourne/5-bathroom-01-d9eba9ba.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/5-bathroom-01-d9eba9ba-sm.webp",
+   "width": 480,
+   "height": 360
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/199-william-st-melbourne/6-laundry-01-b72c5ba4.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/6-laundry-01-b72c5ba4-sm.webp",
+   "width": 360,
+   "height": 480
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/199-william-st-melbourne/7-facility-01-a9a05322.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/7-facility-01-a9a05322-sm.webp",
+   "width": 480,
+   "height": 360
+  },
+  {
+   "category": "FACILITY",
+   "position": 2,
+   "srcLarge": "/media/properties/199-william-st-melbourne/7-facility-02-10a37492.webp",
+   "srcSmall": "/media/properties/199-william-st-melbourne/7-facility-02-10a37492-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "162-rosslyn-st-west-melbourne": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/162-rosslyn-st-west-melbourne/1-front-01-12fda0a8.webp",
+   "srcSmall": "/media/properties/162-rosslyn-st-west-melbourne/1-front-01-12fda0a8-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/162-rosslyn-st-west-melbourne/3-kitchen-01-8888897e.webp",
+   "srcSmall": "/media/properties/162-rosslyn-st-west-melbourne/3-kitchen-01-8888897e-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 2,
+   "srcLarge": "/media/properties/162-rosslyn-st-west-melbourne/3-kitchen-02-efd44fe0.webp",
+   "srcSmall": "/media/properties/162-rosslyn-st-west-melbourne/3-kitchen-02-efd44fe0-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/162-rosslyn-st-west-melbourne/4-bedroom-01-66a41934.webp",
+   "srcSmall": "/media/properties/162-rosslyn-st-west-melbourne/4-bedroom-01-66a41934-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/162-rosslyn-st-west-melbourne/5-bathroom-01-102f0c1f.webp",
+   "srcSmall": "/media/properties/162-rosslyn-st-west-melbourne/5-bathroom-01-102f0c1f-sm.webp",
+   "width": 480,
+   "height": 360
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/162-rosslyn-st-west-melbourne/6-laundry-01-6dc36a1c.webp",
+   "srcSmall": "/media/properties/162-rosslyn-st-west-melbourne/6-laundry-01-6dc36a1c-sm.webp",
+   "width": 1200,
+   "height": 1600
+  }
+ ],
+ "673-la-trobe-st-docklands": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/673-la-trobe-st-docklands/1-front-01-6c7d9530.webp",
+   "srcSmall": "/media/properties/673-la-trobe-st-docklands/1-front-01-6c7d9530-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/673-la-trobe-st-docklands/2-living-01-6cf7d1b3.webp",
+   "srcSmall": "/media/properties/673-la-trobe-st-docklands/2-living-01-6cf7d1b3-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/673-la-trobe-st-docklands/3-kitchen-01-ab0a3695.webp",
+   "srcSmall": "/media/properties/673-la-trobe-st-docklands/3-kitchen-01-ab0a3695-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/673-la-trobe-st-docklands/4-bedroom-01-978c6c23.webp",
+   "srcSmall": "/media/properties/673-la-trobe-st-docklands/4-bedroom-01-978c6c23-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/673-la-trobe-st-docklands/5-bathroom-01-929b2261.webp",
+   "srcSmall": "/media/properties/673-la-trobe-st-docklands/5-bathroom-01-929b2261-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/673-la-trobe-st-docklands/7-facility-01-8d4d8f06.webp",
+   "srcSmall": "/media/properties/673-la-trobe-st-docklands/7-facility-01-8d4d8f06-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FACILITY",
+   "position": 2,
+   "srcLarge": "/media/properties/673-la-trobe-st-docklands/7-facility-02-df46dc74.webp",
+   "srcSmall": "/media/properties/673-la-trobe-st-docklands/7-facility-02-df46dc74-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "551-swanston-st-carlton": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/551-swanston-st-carlton/1-front-01-7ba3084a.webp",
+   "srcSmall": "/media/properties/551-swanston-st-carlton/1-front-01-7ba3084a-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/551-swanston-st-carlton/2-living-01-80b639ba.webp",
+   "srcSmall": "/media/properties/551-swanston-st-carlton/2-living-01-80b639ba-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 2,
+   "srcLarge": "/media/properties/551-swanston-st-carlton/2-living-02-b393edf3.webp",
+   "srcSmall": "/media/properties/551-swanston-st-carlton/2-living-02-b393edf3-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/551-swanston-st-carlton/3-kitchen-01-9d09945b.webp",
+   "srcSmall": "/media/properties/551-swanston-st-carlton/3-kitchen-01-9d09945b-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/551-swanston-st-carlton/4-bedroom-01-103cd085.webp",
+   "srcSmall": "/media/properties/551-swanston-st-carlton/4-bedroom-01-103cd085-sm.webp",
+   "width": 960,
+   "height": 720
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/551-swanston-st-carlton/5-bathroom-01-879b760f.webp",
+   "srcSmall": "/media/properties/551-swanston-st-carlton/5-bathroom-01-879b760f-sm.webp",
+   "width": 1488,
+   "height": 1984
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/551-swanston-st-carlton/6-laundry-01-7aac20bd.webp",
+   "srcSmall": "/media/properties/551-swanston-st-carlton/6-laundry-01-7aac20bd-sm.webp",
+   "width": 1488,
+   "height": 1984
+  }
+ ],
+ "burton-ave-clayton": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/burton-ave-clayton/1-front-01-6fbc7e7c.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/1-front-01-6fbc7e7c-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/burton-ave-clayton/2-living-01-d0f7f4e6.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/2-living-01-d0f7f4e6-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/burton-ave-clayton/3-kitchen-01-302036ba.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/3-kitchen-01-302036ba-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/burton-ave-clayton/4-bedroom-01-e4e1fe6f.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/4-bedroom-01-e4e1fe6f-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/burton-ave-clayton/4-bedroom-02-a8661ddc.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/4-bedroom-02-a8661ddc-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 3,
+   "srcLarge": "/media/properties/burton-ave-clayton/4-bedroom-03-caefa091.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/4-bedroom-03-caefa091-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 4,
+   "srcLarge": "/media/properties/burton-ave-clayton/4-bedroom-04-c761262a.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/4-bedroom-04-c761262a-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/burton-ave-clayton/5-bathroom-01-2eb45297.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/5-bathroom-01-2eb45297-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/burton-ave-clayton/6-laundry-01-b524693b.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/6-laundry-01-b524693b-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/burton-ave-clayton/7-facility-01-da3853c2.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/7-facility-01-da3853c2-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FACILITY",
+   "position": 2,
+   "srcLarge": "/media/properties/burton-ave-clayton/7-facility-02-0b23d2e0.webp",
+   "srcSmall": "/media/properties/burton-ave-clayton/7-facility-02-0b23d2e0-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "kanooka-grove-clayton": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/1-front-01-2c92c9d1.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/1-front-01-2c92c9d1-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/2-living-01-1eff4499.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/2-living-01-1eff4499-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/3-kitchen-01-c1c619f9.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/3-kitchen-01-c1c619f9-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/4-bedroom-01-3075513d.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/4-bedroom-01-3075513d-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/4-bedroom-02-ab9d7e4d.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/4-bedroom-02-ab9d7e4d-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 3,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/4-bedroom-03-2d1794d9.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/4-bedroom-03-2d1794d9-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 4,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/4-bedroom-04-9269de33.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/4-bedroom-04-9269de33-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/5-bathroom-01-d712bb58.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/5-bathroom-01-d712bb58-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/6-laundry-01-69a8556d.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/6-laundry-01-69a8556d-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/kanooka-grove-clayton/7-facility-01-87227c76.webp",
+   "srcSmall": "/media/properties/kanooka-grove-clayton/7-facility-01-87227c76-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "marshall-ave-clayton": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/marshall-ave-clayton/1-front-01-6c920efb.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/1-front-01-6c920efb-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/marshall-ave-clayton/2-living-01-5e95a53b.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/2-living-01-5e95a53b-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 2,
+   "srcLarge": "/media/properties/marshall-ave-clayton/2-living-02-d45df0c0.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/2-living-02-d45df0c0-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/marshall-ave-clayton/3-kitchen-01-0d49f5dd.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/3-kitchen-01-0d49f5dd-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/marshall-ave-clayton/4-bedroom-01-2231e6ff.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/4-bedroom-01-2231e6ff-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/marshall-ave-clayton/4-bedroom-02-fc3d8a35.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/4-bedroom-02-fc3d8a35-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 3,
+   "srcLarge": "/media/properties/marshall-ave-clayton/4-bedroom-03-78f5bba8.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/4-bedroom-03-78f5bba8-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 4,
+   "srcLarge": "/media/properties/marshall-ave-clayton/4-bedroom-04-36796ad7.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/4-bedroom-04-36796ad7-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/marshall-ave-clayton/5-bathroom-01-160b15ee.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/5-bathroom-01-160b15ee-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/marshall-ave-clayton/6-laundry-01-9ef7d4e9.webp",
+   "srcSmall": "/media/properties/marshall-ave-clayton/6-laundry-01-9ef7d4e9-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "stockdale-ave-clayton": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/1-front-01-55447cc4.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/1-front-01-55447cc4-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/2-living-01-8f653f51.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/2-living-01-8f653f51-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/3-kitchen-01-dd495b6f.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/3-kitchen-01-dd495b6f-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 2,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/3-kitchen-02-63273303.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/3-kitchen-02-63273303-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/4-bedroom-01-f4aa2fb6.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/4-bedroom-01-f4aa2fb6-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/4-bedroom-02-d8f7d5d0.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/4-bedroom-02-d8f7d5d0-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 3,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/4-bedroom-03-9c7f3c16.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/4-bedroom-03-9c7f3c16-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 4,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/4-bedroom-04-c054149b.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/4-bedroom-04-c054149b-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 5,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/4-bedroom-05-17e6dea9.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/4-bedroom-05-17e6dea9-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/5-bathroom-01-daa2bea4.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/5-bathroom-01-daa2bea4-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/5-bathroom-02-1fc9a5fb.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/5-bathroom-02-1fc9a5fb-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/6-laundry-01-bf3b28ac.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/6-laundry-01-bf3b28ac-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/stockdale-ave-clayton/7-facility-01-d66e6e86.webp",
+   "srcSmall": "/media/properties/stockdale-ave-clayton/7-facility-01-d66e6e86-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "royal-ave-springvale": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/royal-ave-springvale/1-front-01-dd61ba75.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/1-front-01-dd61ba75-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/royal-ave-springvale/2-living-01-098a7fe5.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/2-living-01-098a7fe5-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LIVING",
+   "position": 2,
+   "srcLarge": "/media/properties/royal-ave-springvale/2-living-02-24564a4f.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/2-living-02-24564a4f-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/royal-ave-springvale/3-kitchen-01-d0d616cb.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/3-kitchen-01-d0d616cb-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 2,
+   "srcLarge": "/media/properties/royal-ave-springvale/3-kitchen-02-1d9298e9.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/3-kitchen-02-1d9298e9-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/royal-ave-springvale/4-bedroom-01-858a2ec1.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/4-bedroom-01-858a2ec1-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/royal-ave-springvale/4-bedroom-02-92414833.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/4-bedroom-02-92414833-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 3,
+   "srcLarge": "/media/properties/royal-ave-springvale/4-bedroom-03-54413cdb.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/4-bedroom-03-54413cdb-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 4,
+   "srcLarge": "/media/properties/royal-ave-springvale/4-bedroom-04-d9df2e4c.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/4-bedroom-04-d9df2e4c-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 5,
+   "srcLarge": "/media/properties/royal-ave-springvale/4-bedroom-05-bda763ab.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/4-bedroom-05-bda763ab-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 6,
+   "srcLarge": "/media/properties/royal-ave-springvale/4-bedroom-06-02226d68.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/4-bedroom-06-02226d68-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 7,
+   "srcLarge": "/media/properties/royal-ave-springvale/4-bedroom-07-e8d5c8c6.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/4-bedroom-07-e8d5c8c6-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/royal-ave-springvale/5-bathroom-01-3a5b60fe.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/5-bathroom-01-3a5b60fe-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/royal-ave-springvale/5-bathroom-02-58749a9a.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/5-bathroom-02-58749a9a-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 3,
+   "srcLarge": "/media/properties/royal-ave-springvale/5-bathroom-03-b6e06a26.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/5-bathroom-03-b6e06a26-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 4,
+   "srcLarge": "/media/properties/royal-ave-springvale/5-bathroom-04-e426c71f.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/5-bathroom-04-e426c71f-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/royal-ave-springvale/6-laundry-01-f04cd0d5.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/6-laundry-01-f04cd0d5-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/royal-ave-springvale/7-facility-01-4b45b749.webp",
+   "srcSmall": "/media/properties/royal-ave-springvale/7-facility-01-4b45b749-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "garnsworthy-st-springvale": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/garnsworthy-st-springvale/1-front-01-1aa40396.webp",
+   "srcSmall": "/media/properties/garnsworthy-st-springvale/1-front-01-1aa40396-sm.webp",
+   "width": 1600,
+   "height": 915
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/garnsworthy-st-springvale/2-living-01-4f95d6fd.webp",
+   "srcSmall": "/media/properties/garnsworthy-st-springvale/2-living-01-4f95d6fd-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/garnsworthy-st-springvale/3-kitchen-01-f8933b95.webp",
+   "srcSmall": "/media/properties/garnsworthy-st-springvale/3-kitchen-01-f8933b95-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/garnsworthy-st-springvale/4-bedroom-01-f08c2394.webp",
+   "srcSmall": "/media/properties/garnsworthy-st-springvale/4-bedroom-01-f08c2394-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BEDROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/garnsworthy-st-springvale/4-bedroom-02-d90a7bd7.webp",
+   "srcSmall": "/media/properties/garnsworthy-st-springvale/4-bedroom-02-d90a7bd7-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/garnsworthy-st-springvale/5-bathroom-01-10844449.webp",
+   "srcSmall": "/media/properties/garnsworthy-st-springvale/5-bathroom-01-10844449-sm.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ],
+ "kos-putri-inn-oasis-gunung-pati": [
+  {
+   "category": "FRONT",
+   "position": 1,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/1-front-01-40082c78.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/1-front-01-40082c78-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "FRONT",
+   "position": 2,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/1-front-02-162de42b.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/1-front-02-162de42b-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "LIVING",
+   "position": 1,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/2-living-01-fac6d447.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/2-living-01-fac6d447-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "KITCHEN",
+   "position": 1,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/3-kitchen-01-70e5ce2c.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/3-kitchen-01-70e5ce2c-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "BEDROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-01-3e60074f.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-01-3e60074f-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "BEDROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-02-a004df27.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-02-a004df27-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "BEDROOM",
+   "position": 3,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-03-9f85c2bc.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-03-9f85c2bc-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "BEDROOM",
+   "position": 4,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-04-b1c35bee.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-04-b1c35bee-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "BEDROOM",
+   "position": 5,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-05-3606f4ce.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-05-3606f4ce-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "BEDROOM",
+   "position": 6,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-06-0fb0b9dd.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/4-bedroom-06-0fb0b9dd-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "BATHROOM",
+   "position": 1,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/5-bathroom-01-4e639a69.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/5-bathroom-01-4e639a69-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "BATHROOM",
+   "position": 2,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/5-bathroom-02-cbe82ac3.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/5-bathroom-02-cbe82ac3-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 1,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/6-laundry-01-043307e2.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/6-laundry-01-043307e2-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 2,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/6-laundry-02-8ee999d5.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/6-laundry-02-8ee999d5-sm.webp",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 3,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/6-laundry-03-97ddfd54.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/6-laundry-03-97ddfd54-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "LAUNDRY",
+   "position": 4,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/6-laundry-04-333980a1.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/6-laundry-04-333980a1-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "FACILITY",
+   "position": 1,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-01-af622a0d.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-01-af622a0d-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "FACILITY",
+   "position": 2,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-02-17fd75f4.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-02-17fd75f4-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "FACILITY",
+   "position": 3,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-03-f376c33a.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-03-f376c33a-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "FACILITY",
+   "position": 4,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-04-32d983f4.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-04-32d983f4-sm.webp",
+   "width": 1600,
+   "height": 2133
+  },
+  {
+   "category": "FACILITY",
+   "position": 5,
+   "srcLarge": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-05-ca251c38.webp",
+   "srcSmall": "/media/properties/kos-putri-inn-oasis-gunung-pati/7-facility-05-ca251c38-sm.webp",
+   "width": 1600,
+   "height": 2133
+  }
+ ]
+}

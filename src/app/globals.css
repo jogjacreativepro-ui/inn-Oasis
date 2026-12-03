@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+/*
+  Token desain Inn Oasis. Spesifikasi visual: docs/design-handoff/HANDOFF.md
+  (preview: docs/design-handoff/design/*.html). Warna selalu lewat token, bukan hex di komponen.
+*/
+@theme {
+  --color-forest: #24473d;
+  --color-sage: #b2c4b4;
+  --color-ivory: #f7f5f0;
+  --color-terracotta: #c88e6c;
+  /* Terracotta gelap untuk TEKS aksen di latar terang (terracotta asli hanya ~2.6:1 di atas ivory) */
+  --color-clay: #9a5f3f;
+  --color-charcoal: #22342e;
+  --color-line: #e3e0d8;
+  --color-muted: #5b6b65;
+  /* Permukaan panel sedikit lebih gelap dari ivory (kartu deskripsi, fasilitas, dsb.) */
+  --color-sand: #efebe2;
+  /* Border field form dan tombol bulat outline (3.3:1 di atas putih; `line` terlalu samar untuk kontrol) */
+  --color-control: #86908a;
+
+  /* Gerak: masuk halus saat halaman dibuka (hero) dan saat menu dropdown terbuka. Tidak ada animasi berulang. */
+  --ease-out-soft: cubic-bezier(0.2, 0.65, 0.3, 1);
+  --animate-fade-up: fade-up 0.8s var(--ease-out-soft) both;
+  --animate-menu-in: menu-in 0.16s ease-out both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes menu-in {
+    from {
+      opacity: 0;
+      transform: translateY(-6px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* Huruf dari next/font/local (variabel diset di <html> oleh layout.tsx) */
+@theme inline {
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-accent: var(--font-playfair), Georgia, serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-ivory text-charcoal antialiased;
+    /* Teks biasa dan UI sedikit lebar; judul memakai stretch-wide, hero memakai stretch-normal */
+    font-stretch: 106%;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-forest;
+  }
+  /* Di latar gelap (footer, CTA band, lightbox, kartu forest/charcoal) cincin fokus ivory supaya terlihat */
+  .site-footer :focus-visible,
+  .cta-band :focus-visible,
+  dialog :focus-visible,
+  .bg-forest :focus-visible,
+  .bg-charcoal :focus-visible {
+    @apply outline-ivory;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    @apply text-muted opacity-100;
+  }
+
+  /*
+    Animasi muncul saat discroll (komponen <Reveal>). Atribut data-reveal hanya dipasang oleh JavaScript
+    pada elemen yang masih di bawah layar, jadi tanpa JS atau dengan "reduce motion" konten tampil biasa.
+  */
+  [data-reveal="hidden"] {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  [data-reveal="shown"] {
+    transition:
+      opacity 0.7s var(--ease-out-soft),
+      transform 0.7s var(--ease-out-soft);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  /* Footer: jarak 136px dari konten, kecuali tepat setelah CTA band (menyambung tanpa celah) */
+  .site-footer {
+    margin-top: 136px;
+  }
+  main:has(> .cta-band:last-child) + .site-footer {
+    margin-top: 0;
+  }
+  main:has(> .cta-band:last-child) + .site-footer .footer-grid {
+    @apply border-t border-ivory/14;
+  }
+  /* Halaman dengan pil WhatsApp mengambang di ponsel: footer diberi ruang supaya tidak tertutup */
+  @media (width < 48rem) {
+    body:has([data-floating-cta]) .site-footer {
+      padding-bottom: 88px;
+    }
+  }
+}
+
+/* Utilitas proyek (Tailwind v4 memakai @utility agar bisa di-@apply) */
+@utility container-page {
+  @apply mx-auto w-full max-w-[75rem] px-6;
+}
+@utility stretch-wide {
+  font-stretch: 112%;
+}
+@utility stretch-normal {
+  font-stretch: 100%;
+}
+/* Kata aksen miring di judul ("Find your place to *stay*"). Bukan untuk teks biasa, tombol, atau label. */
+@utility accent {
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  letter-spacing: -0.01em;
+}
+/* Judul bagian: "Explore by area", "Featured homes" */
+@utility section-title {
+  @apply stretch-wide text-[clamp(34px,4.2vw,54px)] leading-[1.06] font-normal tracking-[-0.03em] text-charcoal;
+}
+@utility btn {
+  @apply stretch-wide inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-[22px] py-2.5 text-sm font-medium transition-colors;
+}
+@utility btn-primary {
+  @apply btn bg-forest text-ivory hover:bg-charcoal;
+}
+@utility btn-secondary {
+  @apply btn border border-forest text-forest hover:bg-forest hover:text-ivory;
+}
+/* Tombol di atas foto / latar gelap */
+@utility btn-light {
+  @apply btn bg-ivory text-forest hover:bg-sage focus-visible:outline-ivory;
+}
+@utility btn-outline-light {
+  @apply btn border border-ivory/60 text-ivory hover:bg-ivory/10 focus-visible:outline-ivory;
+}
+@utility eyebrow {
+  @apply text-xs font-semibold tracking-[0.14em] text-muted uppercase;
+}
+/*
+  Foto hero memudar ke latar ivory di atas (mulai dari belakang judul, kurva ease-out panjang supaya tidak ada tepi)
+  dan di bawah (di belakang About)
+*/
+@utility hero-fade {
+  background: linear-gradient(
+    to bottom,
+    var(--color-ivory) 0%,
+    color-mix(in srgb, var(--color-ivory) 94%, transparent) 6%,
+    color-mix(in srgb, var(--color-ivory) 82%, transparent) 12%,
+    color-mix(in srgb, var(--color-ivory) 64%, transparent) 19%,
+    color-mix(in srgb, var(--color-ivory) 44%, transparent) 26%,
+    color-mix(in srgb, var(--color-ivory) 26%, transparent) 33%,
+    color-mix(in srgb, var(--color-ivory) 12%, transparent) 40%,
+    color-mix(in srgb, var(--color-ivory) 4%, transparent) 46%,
+    transparent 52%,
+    transparent 62%,
+    color-mix(in srgb, var(--color-ivory) 78%, transparent) 81%,
+    var(--color-ivory) 97%
+  );
+}
+@utility panel {
+  @apply rounded-3xl bg-sand p-[clamp(22px,3vw,32px)];
+}
+@utility panel-title {
+  @apply stretch-wide text-[22px] leading-7 font-semibold tracking-[-0.02em] text-charcoal;
+}
+@utility field {
+  @apply min-h-[46px] w-full rounded-xl border border-control bg-white px-3.5 py-[11px] text-[15px] text-charcoal;
+}

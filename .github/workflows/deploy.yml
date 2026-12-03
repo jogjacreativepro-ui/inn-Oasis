@@ -1,0 +1,50 @@
+# Push ke main -> cek TypeScript -> build situs statis (out/) -> unggah ke hosting Rumahweb via FTPS -> cek situs.
+# Secrets repo: FTP_SERVER (haruman.iixcp.rumahweb.net), FTP_USERNAME, FTP_PASSWORD (akun cPanel/FTP hosting).
+# Hanya file yang berubah yang diunggah; file bawaan hosting di public_html (.well-known, cgi-bin, php.ini) tidak disentuh.
+name: Deploy ke Rumahweb
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Deploy berurutan, tidak saling membatalkan
+concurrency:
+  group: deploy-hosting
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run typecheck
+
+      - name: Build situs statis
+        run: npm run build
+        env:
+          SITE_URL: https://innoasisstay.com
+
+      - name: Unggah ke public_html (FTPS)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          local-dir: ./out/
+          server-dir: ./public_html/
+
+      - name: Cek situs
+        run: |
+          curl -fsS --retry 5 --retry-delay 5 --retry-all-errors https://innoasisstay.com/ | grep -q "Inn Oasis Accommodation"
+          curl -fsS https://innoasisstay.com/id/ | grep -q 'lang="id"'
